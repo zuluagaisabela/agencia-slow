@@ -1,0 +1,9 @@
+node_modules
+.next
+.vercel
+.env*
+!.env.example
+tsconfig.tsbuildinfo
+# Fotos que no se usan (pueden tener alcohol o marcas de terceros)
+public/img/bano.jpg
+public/img/meson.jpg
