@@ -18,6 +18,7 @@ Propuesta académica del equipo Idea Creativa: no es un sitio oficial de SLOW.
 - `/herramientas/estudio` · **Estudio de Sol**: carruseles con las plantillas de SLOW (`components/lienzo.ts`), fotos propias, editor de foto (encuadre, brillo, contraste, calidez), "Sol, ajusta esta foto" (`app/api/foto`), cambio de una lámina con palabras (`app/api/lamina`), carrusel completo (`app/api/carrusel`), descarga en PNG o PDF para LinkedIn. Incluye el **calendario** y la subida de piezas terminadas del diseñador. Todo se guarda en el navegador (IndexedDB).
 - **Semáforo de Tomás** en `/reportes`: reglas fijas sin IA (`lib/semaforo.ts`).
 - **Chat** de cada agente con archivos adjuntos (fotos y PDF): `app/api/agente`.
+- `/piloto` · **Piloto simulado** de 2 semanas: resultados de un modelo con supuestos explícitos (no son datos reales), calculados con `scripts/simular_piloto.py` sobre la línea base real, más la auditoría y la conclusión de Marta sobre esa simulación (`lib/piloto.ts`).
 
 ## Cómo se construyó
 
