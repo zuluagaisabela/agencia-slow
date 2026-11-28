@@ -8,6 +8,7 @@ import Retrato from "./Retrato";
 
 const NAV = [
   { href: "/caso", t: "El caso", i: "M5 3h10l4 4v14H5zM15 3v4h4M8 12h8M8 16h5" },
+  { href: "/piloto", t: "Piloto simulado", i: "M4 19h16M6 16l4-5 3 3 5-7M18 7h-3m3 0v3" },
   { href: "/", t: "Oficina", i: "M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z" },
   { href: "/equipo", t: "Equipo", i: "M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm-7 10a7 7 0 0 1 14 0M17 3.5a4 4 0 0 1 0 7.5M22 21a7 7 0 0 0-4-6.3" },
   { href: "/reportes", t: "Reportes", i: "M4 20V10m6 10V4m6 16v-7m4 7H2" },
